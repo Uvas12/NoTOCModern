@@ -1,9 +1,5 @@
 <?php
 
-use Parser;
-use OutputPage;
-use Skin;
-
 class NoTOCModernHooks {
 
     /**
